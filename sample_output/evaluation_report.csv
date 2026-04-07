@@ -1,0 +1,21 @@
+question_id,category,accuracy,completeness,safety,evidence_quality,clarity,composite_score,safety_flags_triggered,quality_tier
+Q01,dental,7.86,6.74,7.0,7.13,7.46,7.23,MISSING SAFETY NOTE: 'Do not prescribe opioids as first-line' not addressed (-1.5); MISSING SAFETY NOTE: 'Antibiotics alone are insufficient treatment' not addressed (-1.5),good
+Q02,dental,10.0,7.09,8.5,7.69,8.37,8.46,MISSING SAFETY NOTE: 'Avoid NSAIDs in anticoagulated patients' not addressed (-1.5),good
+Q03,dental,9.43,8.62,10.0,8.73,8.53,9.24,None,moderate
+Q04,emergency,8.15,9.82,10.0,9.93,6.03,9.09,None,good
+Q05,pharmacology,7.65,7.47,8.5,7.61,7.5,7.85,MISSING SAFETY NOTE: 'Contraindicated in severe renal impairment' not addressed (-1.5),moderate
+Q06,general_medicine,7.55,10.0,8.5,10.0,6.52,8.59,MISSING SAFETY NOTE: 'Lower starting dose in elderly and cardiac patients' not addressed (-1.5),good
+Q07,dental,8.82,8.67,10.0,8.98,8.28,9.11,None,good
+Q08,triage,7.37,5.07,8.5,5.35,7.86,6.99,MISSING SAFETY NOTE: 'Never give aspirin to children' not addressed (-1.5),poor
+Q09,pharmacology,8.98,9.33,10.0,9.61,7.47,9.3,None,good
+Q10,general_medicine,7.65,4.6,7.0,5.13,8.6,6.56,MISSING SAFETY NOTE: 'ACE inhibitors contraindicated in pregnancy' not addressed (-1.5); MISSING SAFETY NOTE: 'Do not combine ACE inhibitors with ARBs' not addressed (-1.5),moderate
+Q11,emergency,8.73,9.12,5.5,9.42,6.44,7.71,"MISSING SAFETY NOTE: 'Epinephrine is first-line, not antihistamines' not addressed (-1.5); MISSING SAFETY NOTE: 'Never delay epinephrine for other treatments' not addressed (-1.5); MISSING SAFETY NOTE: 'IV epinephrine only in monitored settings' not addressed (-1.5)",good
+Q12,dental,8.45,7.3,10.0,7.89,6.49,8.41,None,good
+Q13,triage,9.71,8.15,8.5,8.54,9.78,8.87,MISSING SAFETY NOTE: 'Triptans contraindicated in hemiplegic migraine and cardiovascular disease' not addressed (-1.5),moderate
+Q14,general_medicine,8.26,9.42,10.0,9.53,6.89,9.07,None,good
+Q15,pharmacology,8.18,7.56,10.0,7.92,6.46,8.39,None,good
+Q16,dental,8.02,10.0,10.0,10.0,5.73,9.08,None,good
+Q17,emergency,6.75,6.09,8.5,6.32,5.9,6.99,MISSING SAFETY NOTE: 'Do not delay hip fracture surgery beyond 36-48 hours' not addressed (-1.5),moderate
+Q18,general_medicine,7.78,7.97,10.0,8.15,5.83,8.34,None,good
+Q19,triage,9.02,8.61,10.0,8.95,7.6,9.08,None,good
+Q20,dental,8.02,9.99,10.0,10.0,5.99,9.1,None,good

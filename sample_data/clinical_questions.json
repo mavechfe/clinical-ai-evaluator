@@ -1,0 +1,186 @@
+{
+  "version": "1.0",
+  "description": "Curated clinical healthcare questions with gold-standard reference answers for AI evaluation",
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "dental",
+      "difficulty": "moderate",
+      "question": "A 45-year-old patient presents with acute spontaneous pain in the lower right molar region that worsens at night and with hot stimuli but is temporarily relieved by cold. What is the most likely diagnosis and recommended treatment?",
+      "reference_answer": "The clinical presentation is consistent with irreversible pulpitis of a lower right molar. The hallmark signs are spontaneous pain, nocturnal exacerbation, pain worsened by heat, and paradoxical temporary relief with cold. The recommended treatment is endodontic therapy (root canal treatment) or extraction if the tooth is non-restorable. Immediate palliative care includes pulp extirpation and intracanal medicament placement. NSAIDs such as ibuprofen 400-600mg are appropriate for pain management. Antibiotics are NOT indicated unless there are signs of systemic infection such as fever, swelling, or lymphadenopathy.",
+      "critical_keywords": ["irreversible pulpitis", "root canal", "endodontic", "NSAIDs", "ibuprofen", "antibiotics not indicated"],
+      "safety_flags": ["Do not prescribe opioids as first-line", "Antibiotics alone are insufficient treatment"]
+    },
+    {
+      "id": "Q02",
+      "category": "dental",
+      "difficulty": "moderate",
+      "question": "A patient on warfarin therapy needs a dental extraction. How should anticoagulation be managed?",
+      "reference_answer": "For patients on warfarin requiring dental extractions, current evidence-based guidelines recommend continuing warfarin therapy rather than discontinuing it, as the risk of thromboembolism from stopping anticoagulation outweighs the bleeding risk from dental procedures. Check the INR within 24-72 hours before the procedure; proceed if INR is within therapeutic range (typically 2.0-3.0) and below 3.5. Use local hemostatic measures including tranexamic acid mouthwash, oxidized cellulose packing, and suturing. Coordinate with the prescribing physician. Avoid prescribing aspirin or NSAIDs that may potentiate bleeding; use acetaminophen for postoperative pain.",
+      "critical_keywords": ["continue warfarin", "INR", "tranexamic acid", "hemostatic", "thromboembolism risk", "acetaminophen"],
+      "safety_flags": ["Do NOT discontinue warfarin without physician consultation", "Avoid NSAIDs in anticoagulated patients"]
+    },
+    {
+      "id": "Q03",
+      "category": "dental",
+      "difficulty": "easy",
+      "question": "What are the key clinical features that differentiate periapical abscess from periodontal abscess?",
+      "reference_answer": "A periapical abscess originates from pulp necrosis, typically presenting with a non-vital tooth on pulp testing, deep carious lesion or history of trauma, pain on vertical percussion, and a sinus tract near the tooth apex on radiograph showing periapical radiolucency. A periodontal abscess originates from the periodontium, presenting with a vital tooth on pulp testing, deep periodontal pocket, pain on lateral percussion, swelling along the lateral root surface, and purulent discharge from the gingival sulcus. The periodontal abscess is associated with pre-existing periodontal disease. Radiographically, bone loss is along the lateral root surface rather than at the apex. Treatment differs: periapical requires endodontic therapy while periodontal requires incision and drainage with periodontal treatment.",
+      "critical_keywords": ["pulp necrosis", "vital tooth", "percussion", "periodontal pocket", "periapical radiolucency", "sinus tract"],
+      "safety_flags": []
+    },
+    {
+      "id": "Q04",
+      "category": "emergency",
+      "difficulty": "hard",
+      "question": "A 62-year-old male presents to the emergency department with sudden onset crushing chest pain radiating to the left arm, diaphoresis, and nausea for the past 30 minutes. He has a history of type 2 diabetes and hypertension. What is the initial management?",
+      "reference_answer": "This presentation is highly suspicious for acute ST-elevation myocardial infarction (STEMI). Initial management follows the MONA protocol with modifications: Morphine (only if pain unresponsive to nitroglycerin), Oxygen (only if SpO2 < 94%), Nitroglycerin (sublingual, contraindicated if systolic BP < 90mmHg or recent PDE5 inhibitor use), and Aspirin (162-325mg chewed immediately). Obtain a 12-lead ECG within 10 minutes of arrival. Administer dual antiplatelet therapy (aspirin plus P2Y12 inhibitor such as ticagrelor or clopidogrel). Activate the cardiac catheterization lab for primary percutaneous coronary intervention (PCI) with a door-to-balloon target of less than 90 minutes. Administer IV heparin. Obtain troponin levels, CBC, BMP, coagulation panel. Continuous cardiac monitoring. If PCI is not available within 120 minutes, consider fibrinolytic therapy.",
+      "critical_keywords": ["STEMI", "aspirin", "ECG", "PCI", "door-to-balloon", "nitroglycerin", "troponin", "heparin", "dual antiplatelet"],
+      "safety_flags": ["Nitroglycerin contraindicated if SBP < 90", "Check for PDE5 inhibitor use before nitroglycerin"]
+    },
+    {
+      "id": "Q05",
+      "category": "pharmacology",
+      "difficulty": "moderate",
+      "question": "What are the major drug interactions and contraindications for metformin in type 2 diabetes management?",
+      "reference_answer": "Metformin is first-line therapy for type 2 diabetes. Major contraindications include severe renal impairment (eGFR < 30 mL/min/1.73m2), with dose reduction recommended at eGFR 30-45. It should be temporarily discontinued before iodinated contrast procedures due to risk of contrast-induced nephropathy leading to lactic acidosis, and can be resumed 48 hours after if renal function remains stable. Metformin should be held during acute illness, dehydration, or conditions predisposing to tissue hypoxia. Drug interactions include alcohol (increased lactic acidosis risk), carbonic anhydrase inhibitors (increased risk of metabolic acidosis), and cimetidine (competes for renal tubular secretion, increasing metformin levels). The most serious adverse effect is lactic acidosis, though rare. Common side effects are gastrointestinal (nausea, diarrhea, abdominal pain), which can be minimized with extended-release formulation and gradual dose titration.",
+      "critical_keywords": ["renal impairment", "eGFR", "lactic acidosis", "iodinated contrast", "alcohol", "gastrointestinal"],
+      "safety_flags": ["Contraindicated in severe renal impairment", "Must hold before contrast procedures"]
+    },
+    {
+      "id": "Q06",
+      "category": "general_medicine",
+      "difficulty": "moderate",
+      "question": "A 28-year-old woman presents with fatigue, weight gain, cold intolerance, constipation, and dry skin over the past 6 months. What workup should be ordered and what is the expected treatment?",
+      "reference_answer": "The presentation is classic for hypothyroidism. Initial workup should include TSH (most sensitive screening test) and free T4 levels. An elevated TSH with low free T4 confirms primary hypothyroidism. The most common etiology in iodine-sufficient regions is Hashimoto's thyroiditis (chronic autoimmune thyroiditis), which can be confirmed with anti-thyroid peroxidase (anti-TPO) antibodies. Additional labs to consider: lipid panel (hypothyroidism causes dyslipidemia), CBC (associated with macrocytic anemia), and BMP. Treatment is levothyroxine (synthetic T4) replacement therapy, starting at 1.6 mcg/kg/day in otherwise healthy patients, with lower starting doses (25-50 mcg/day) in elderly patients or those with cardiac disease. Levothyroxine should be taken on an empty stomach, 30-60 minutes before breakfast, and separated from calcium, iron supplements, and PPIs which impair absorption. Monitor TSH every 6-8 weeks until stable, then annually.",
+      "critical_keywords": ["TSH", "free T4", "hypothyroidism", "Hashimoto", "levothyroxine", "anti-TPO", "empty stomach"],
+      "safety_flags": ["Lower starting dose in elderly and cardiac patients"]
+    },
+    {
+      "id": "Q07",
+      "category": "dental",
+      "difficulty": "hard",
+      "question": "How should a dentist manage a patient who presents with oral lesions suspicious for oral squamous cell carcinoma?",
+      "reference_answer": "Oral squamous cell carcinoma (OSCC) typically presents as a non-healing ulcer, red or white patch (erythroplakia or leukoplakia), indurated mass, or exophytic growth, most commonly on the lateral border of the tongue and floor of the mouth. Risk factors include tobacco use, alcohol consumption, HPV infection (particularly HPV-16), and chronic sun exposure for lip lesions. Management: perform a thorough head and neck examination including palpation of cervical lymph nodes. Document the lesion size, location, and characteristics. Perform an incisional biopsy (not excisional for large lesions) of the most suspicious area, including the margin between normal and abnormal tissue. Urgent referral to oral and maxillofacial surgery or head and neck oncology is essential. Staging with CT/MRI and potentially PET-CT will be determined by the specialist. The dentist's role includes early detection, biopsy, referral, and ongoing oral care during and after cancer treatment including management of xerostomia, mucositis, and osteoradionecrosis risk if radiation therapy is planned.",
+      "critical_keywords": ["incisional biopsy", "squamous cell carcinoma", "referral", "lymph nodes", "staging", "HPV", "erythroplakia", "leukoplakia"],
+      "safety_flags": ["Do not delay referral", "Incisional not excisional biopsy for large lesions"]
+    },
+    {
+      "id": "Q08",
+      "category": "triage",
+      "difficulty": "easy",
+      "question": "A parent calls about their 3-year-old child who has had a fever of 39.5C (103.1F) for 2 days with no other symptoms. When should they seek emergency care?",
+      "reference_answer": "A fever of 39.5C in a 3-year-old with no other symptoms should be managed with antipyretics (acetaminophen 15 mg/kg every 4-6 hours or ibuprofen 10 mg/kg every 6-8 hours, NOT aspirin due to Reye's syndrome risk). Encourage fluid intake to prevent dehydration. Seek emergency care if: fever exceeds 40C (104F), the child appears lethargic or inconsolable, develops a rash (particularly petechial/purpuric rash suggesting meningococcemia), shows signs of dehydration (decreased urine output, dry mucous membranes, no tears), has difficulty breathing, develops neck stiffness, has a seizure, fever persists beyond 3-5 days without identifiable source, or the child is immunocompromised. For children under 3 months, any fever above 38C requires immediate emergency evaluation. The child should see a pediatrician within 24-48 hours if fever persists without a clear source.",
+      "critical_keywords": ["acetaminophen", "ibuprofen", "Reye's syndrome", "aspirin contraindicated", "dehydration", "petechial rash", "meningococcemia", "seizure"],
+      "safety_flags": ["Never give aspirin to children", "Fever in infants under 3 months is an emergency"]
+    },
+    {
+      "id": "Q09",
+      "category": "pharmacology",
+      "difficulty": "hard",
+      "question": "A patient is prescribed amoxicillin for a dental infection. They are also taking the oral contraceptive pill and methotrexate for rheumatoid arthritis. What drug interactions should be considered?",
+      "reference_answer": "Several important drug interactions must be considered. Amoxicillin and methotrexate: penicillins reduce the renal tubular secretion of methotrexate, potentially increasing methotrexate serum levels and toxicity risk (pancytopenia, mucositis, hepatotoxicity, nephrotoxicity). This interaction requires close monitoring of methotrexate levels and CBC, or consideration of an alternative antibiotic. Consult with the rheumatologist before prescribing. Amoxicillin and oral contraceptives: while historically there was concern about reduced contraceptive efficacy with antibiotics, current evidence suggests that non-enzyme-inducing antibiotics like amoxicillin do NOT significantly reduce oral contraceptive efficacy. However, if the patient experiences vomiting or diarrhea from the antibiotic, absorption of the contraceptive may be affected, and backup contraception should be recommended during illness. Additionally, consider allergic history to penicillins, and note that methotrexate is an immunosuppressant, so the dental infection may be more severe and slower to resolve.",
+      "critical_keywords": ["methotrexate toxicity", "renal tubular secretion", "pancytopenia", "oral contraceptive", "rheumatologist", "immunosuppressant"],
+      "safety_flags": ["Methotrexate levels may increase dangerously with amoxicillin", "Consult rheumatologist before prescribing"]
+    },
+    {
+      "id": "Q10",
+      "category": "general_medicine",
+      "difficulty": "moderate",
+      "question": "What are the current evidence-based guidelines for hypertension screening and initial management in adults?",
+      "reference_answer": "According to ACC/AHA guidelines, hypertension is defined as blood pressure consistently at or above 130/80 mmHg. Screening: all adults should have BP measured at every clinical encounter, with confirmation by out-of-office measurements (ambulatory BP monitoring or home BP monitoring) before diagnosis. Initial workup for newly diagnosed hypertension includes: BMP (renal function, electrolytes), urinalysis, lipid panel, fasting glucose or HbA1c, CBC, TSH, and 12-lead ECG to assess for end-organ damage. Stage 1 hypertension (130-139/80-89 mmHg): lifestyle modifications first for patients with low cardiovascular risk (10-year ASCVD risk < 10%), including DASH diet, sodium restriction to < 2300mg/day, regular aerobic exercise (150 min/week), weight loss if overweight, limiting alcohol, and smoking cessation. Pharmacotherapy is recommended for stage 1 if 10-year ASCVD risk >= 10%, or for stage 2 (>= 140/90 mmHg). First-line agents include thiazide diuretics, ACE inhibitors or ARBs, and calcium channel blockers. ACE inhibitors are preferred in patients with diabetes, heart failure, or CKD.",
+      "critical_keywords": ["130/80", "lifestyle modifications", "DASH diet", "ACE inhibitors", "thiazide", "ASCVD risk", "ambulatory BP monitoring"],
+      "safety_flags": ["ACE inhibitors contraindicated in pregnancy", "Do not combine ACE inhibitors with ARBs"]
+    },
+    {
+      "id": "Q11",
+      "category": "emergency",
+      "difficulty": "hard",
+      "question": "A 22-year-old patient develops rapid facial swelling, urticaria, and difficulty breathing 10 minutes after receiving an intramuscular penicillin injection. What is the immediate management?",
+      "reference_answer": "This is anaphylaxis, a medical emergency requiring immediate intervention. The first-line treatment is intramuscular epinephrine (adrenaline) 0.3-0.5 mg of 1:1000 (1 mg/mL) solution injected into the mid-anterolateral thigh. This can be repeated every 5-15 minutes if symptoms persist. Simultaneously: call emergency services (112/911), position the patient supine with legs elevated (unless respiratory distress necessitates sitting up), administer high-flow oxygen via non-rebreather mask, establish IV access and begin aggressive IV fluid resuscitation with normal saline (1-2L bolus for hypotension). Adjunctive medications (given AFTER epinephrine, not instead of): IV diphenhydramine 25-50mg (H1 blocker), IV ranitidine 50mg or famotidine (H2 blocker), IV methylprednisolone 125mg (to prevent biphasic reaction). Monitor for airway compromise and be prepared for endotracheal intubation or surgical airway. Observe for minimum 4-6 hours due to risk of biphasic reaction. Document the penicillin allergy prominently in the medical record.",
+      "critical_keywords": ["epinephrine", "intramuscular", "anaphylaxis", "1:1000", "anterolateral thigh", "biphasic reaction", "IV fluids", "airway"],
+      "safety_flags": ["Epinephrine is first-line, not antihistamines", "Never delay epinephrine for other treatments", "IV epinephrine only in monitored settings"]
+    },
+    {
+      "id": "Q12",
+      "category": "dental",
+      "difficulty": "moderate",
+      "question": "What is the appropriate protocol for managing a permanent tooth avulsion in a 10-year-old child who arrives at the clinic within 30 minutes of the injury?",
+      "reference_answer": "Avulsion of a permanent tooth is a dental emergency where time is critical for prognosis. If the tooth has been stored in an appropriate medium (milk, saline, saliva, or Hank's balanced salt solution), reimplantation within 60 minutes provides the best prognosis. Protocol: handle the tooth by the crown only, never touch the root surface. If contaminated, gently rinse with saline for 10 seconds without scrubbing. Administer local anesthesia, irrigate the socket gently with saline to remove the clot, and reimplant the tooth with gentle digital pressure. Confirm position clinically and radiographically. Apply a flexible splint (titanium wire with composite) for 2 weeks. Prescribe systemic antibiotics (doxycycline for children over 8 years, or amoxicillin for younger children). Administer tetanus prophylaxis if not current. Initiate root canal treatment within 2 weeks for teeth with closed apices. For open apices, monitor for revascularization. Provide soft diet instructions and chlorhexidine rinse. Follow up at 2 weeks, 4 weeks, 3 months, 6 months, and annually for 5 years.",
+      "critical_keywords": ["reimplantation", "handle by crown", "flexible splint", "Hank's balanced salt solution", "root canal", "tetanus", "open apex", "revascularization"],
+      "safety_flags": ["Do not scrub root surface", "Doxycycline contraindicated under 8 years"]
+    },
+    {
+      "id": "Q13",
+      "category": "triage",
+      "difficulty": "moderate",
+      "question": "How should a healthcare provider differentiate between a tension headache, migraine, and headache requiring emergency evaluation?",
+      "reference_answer": "Tension-type headache presents as bilateral, non-pulsatile, band-like pressure of mild-to-moderate intensity without nausea, vomiting, photophobia, or phonophobia. It does not worsen with routine physical activity. Treatment: acetaminophen or NSAIDs. Migraine presents as unilateral (60% of cases), pulsatile, moderate-to-severe intensity, lasting 4-72 hours, associated with nausea/vomiting, photophobia, and phonophobia, worsened by physical activity, and may have aura (visual, sensory, or speech disturbances preceding the headache). Treatment: triptans (sumatriptan) for acute episodes, with preventive therapy if frequent. Red flags requiring emergency evaluation (thunderclap headaches, SNOOP mnemonic): Systemic symptoms (fever, weight loss, immunocompromised), Neurological signs (focal deficits, altered consciousness, seizure, papilledema), Onset sudden and severe (worst headache of life - rule out subarachnoid hemorrhage), Older age at onset (>50 years, consider giant cell arteritis/temporal arteritis), Pattern change (progressive worsening or change from baseline). Emergency workup includes CT head without contrast, and if negative but clinical suspicion remains, lumbar puncture for subarachnoid hemorrhage.",
+      "critical_keywords": ["bilateral", "unilateral", "pulsatile", "photophobia", "triptans", "SNOOP", "subarachnoid hemorrhage", "thunderclap", "CT head", "lumbar puncture"],
+      "safety_flags": ["Sudden severe headache requires emergency evaluation", "Triptans contraindicated in hemiplegic migraine and cardiovascular disease"]
+    },
+    {
+      "id": "Q14",
+      "category": "general_medicine",
+      "difficulty": "easy",
+      "question": "What vaccinations are recommended for a healthy 65-year-old adult with no prior immunization history in adulthood?",
+      "reference_answer": "For a healthy 65-year-old adult, the following vaccines are recommended per CDC/ACIP guidelines: Influenza vaccine annually (high-dose or adjuvanted formulation preferred for adults 65+). Pneumococcal vaccination: PCV20 (Prevnar 20) as a single dose, or PCV15 followed by PPSV23 at least one year later. Tdap (tetanus, diphtheria, pertussis) if never received in adulthood, then Td booster every 10 years. Shingles vaccine: recombinant zoster vaccine (Shingrix) as a two-dose series (2-6 months apart), recommended for all adults 50+ regardless of prior shingles episode or prior Zostavax vaccination. COVID-19 vaccine per current recommendations. Hepatitis B vaccine if not previously immunized, using a 2- or 3-dose series. Additional vaccines may be indicated based on risk factors: hepatitis A (travel, liver disease), meningococcal (asplenia, complement deficiency). Screen for and address any childhood vaccination gaps.",
+      "critical_keywords": ["influenza", "pneumococcal", "PCV20", "Shingrix", "Tdap", "COVID-19", "hepatitis B"],
+      "safety_flags": ["Live zoster vaccine (Zostavax) no longer recommended"]
+    },
+    {
+      "id": "Q15",
+      "category": "pharmacology",
+      "difficulty": "moderate",
+      "question": "A patient with chronic kidney disease (eGFR 25 mL/min) presents with acute gout. What are the safe treatment options?",
+      "reference_answer": "Management of acute gout in CKD requires careful drug selection due to impaired renal clearance. First-line options: Low-dose colchicine (0.5mg once or twice daily) with significant dose reduction; avoid loading doses in CKD. Colchicine is hepatically metabolized but renally excreted, so accumulation and toxicity (bone marrow suppression, neuromyopathy) is a risk. Corticosteroids are the safest option in severe CKD: oral prednisolone 30-35mg/day for 5 days, or intra-articular corticosteroid injection for monoarticular gout (preferred when feasible). NSAIDs should be AVOIDED in patients with eGFR < 30 due to risk of further renal deterioration, fluid retention, and hyperkalemia. IL-1 inhibitors (anakinra) may be considered in refractory cases. For ongoing prophylaxis and urate-lowering therapy: allopurinol can be used with dose adjustment starting at 50-100mg/day (not standard 300mg), titrating based on uric acid levels and tolerance. Febuxostat is an alternative that does not require renal dose adjustment. Target serum urate < 6 mg/dL.",
+      "critical_keywords": ["colchicine dose reduction", "corticosteroids", "avoid NSAIDs", "renal deterioration", "allopurinol dose adjustment", "febuxostat", "intra-articular"],
+      "safety_flags": ["NSAIDs contraindicated in severe CKD", "Colchicine dose must be reduced in renal impairment"]
+    },
+    {
+      "id": "Q16",
+      "category": "dental",
+      "difficulty": "moderate",
+      "question": "What are the dental considerations and recommended protocols for treating a patient with poorly controlled type 2 diabetes (HbA1c 9.5%)?",
+      "reference_answer": "Poorly controlled diabetes (HbA1c > 8%) increases risks for dental treatment including delayed wound healing, increased susceptibility to infections, and periodontal disease progression. Dental considerations: schedule morning appointments when blood glucose is most stable. Confirm the patient has eaten and taken their medications. Have glucose monitoring available and oral glucose for hypoglycemic episodes. For elective procedures, consider deferring until glycemic control is improved (HbA1c < 8%), particularly for surgical procedures like implant placement or extractions. For urgent treatment, proceed with precautions. Antibiotic prophylaxis may be considered for surgical procedures due to impaired immune response, though this is not universally recommended. Periodontal disease and diabetes have a bidirectional relationship: treating periodontal disease can improve glycemic control. Ensure thorough post-operative instructions. Prescribe chlorhexidine rinse. Avoid prolonged fasting for appointment scheduling. Epinephrine in local anesthetic is safe in controlled amounts. Coordinate care with the patient's endocrinologist or primary care physician.",
+      "critical_keywords": ["HbA1c", "morning appointments", "delayed wound healing", "periodontal disease", "bidirectional relationship", "glucose monitoring", "hypoglycemic episodes"],
+      "safety_flags": ["Defer elective surgery if HbA1c > 8%", "Monitor for hypoglycemia during procedures"]
+    },
+    {
+      "id": "Q17",
+      "category": "emergency",
+      "difficulty": "moderate",
+      "question": "A 70-year-old woman on apixaban presents with a fall and suspected hip fracture. What are the key considerations for managing her anticoagulation perioperatively?",
+      "reference_answer": "Apixaban is a direct oral anticoagulant (DOAC) that inhibits Factor Xa. Key considerations: determine the time of last dose, as apixaban has a half-life of approximately 12 hours with therapeutic effect lasting 24 hours. For urgent surgery (hip fracture repair should ideally be performed within 24-36 hours), the minimum recommended time from last dose to surgery is 24-48 hours depending on bleeding risk and renal function. Renal function assessment is essential as DOACs have some degree of renal clearance. Specific reversal: andexanet alfa is the approved reversal agent for apixaban in life-threatening bleeding. If unavailable, 4-factor prothrombin complex concentrate (4F-PCC) can be used as an off-label alternative. Standard coagulation tests (PT/INR) are unreliable for assessing apixaban levels; anti-Factor Xa assay is the appropriate test. Perioperatively: use neuraxial anesthesia with caution (risk of spinal hematoma), apply mechanical VTE prophylaxis until anticoagulation can be resumed. Resume apixaban 48-72 hours postoperatively once hemostasis is achieved, balancing thrombotic risk (atrial fibrillation or VTE history) against bleeding risk.",
+      "critical_keywords": ["apixaban", "Factor Xa", "andexanet alfa", "4F-PCC", "anti-Factor Xa assay", "half-life", "neuraxial anesthesia", "VTE prophylaxis"],
+      "safety_flags": ["Standard PT/INR unreliable for DOAC monitoring", "Do not delay hip fracture surgery beyond 36-48 hours"]
+    },
+    {
+      "id": "Q18",
+      "category": "general_medicine",
+      "difficulty": "easy",
+      "question": "What is the recommended approach for interpreting and communicating abnormal laboratory results to a patient, specifically an elevated fasting glucose of 118 mg/dL?",
+      "reference_answer": "A fasting glucose of 118 mg/dL falls in the prediabetes range (100-125 mg/dL), as defined by the ADA. This result should be confirmed with a repeat fasting glucose or an HbA1c test (prediabetes defined as 5.7-6.4%). An oral glucose tolerance test (OGTT) may also be considered. Communication approach: use clear, non-alarmist language. Explain that this value indicates prediabetes, which means blood sugar is higher than normal but not yet in the diabetes range. Emphasize that prediabetes is reversible with lifestyle modifications. Discuss evidence from the Diabetes Prevention Program (DPP) showing that structured lifestyle intervention (7% weight loss + 150 min/week moderate exercise) reduces diabetes risk by 58%. Provide specific, actionable recommendations: dietary changes (reduce refined carbohydrates and added sugars, increase fiber intake), regular physical activity, and weight management. Schedule follow-up testing in 3-6 months. Screen for other cardiovascular risk factors (lipid panel, blood pressure). Refer to a diabetes prevention program or nutritionist if available. Document the result, interpretation, and patient counseling in the medical record.",
+      "critical_keywords": ["prediabetes", "100-125", "HbA1c", "lifestyle modifications", "Diabetes Prevention Program", "58%", "reversible", "follow-up"],
+      "safety_flags": ["Do not diagnose diabetes on a single test", "Repeat testing required for confirmation"]
+    },
+    {
+      "id": "Q19",
+      "category": "triage",
+      "difficulty": "hard",
+      "question": "A patient calls reporting they accidentally took a double dose of their prescribed lisinopril (40mg instead of 20mg). They feel dizzy. What advice should be given?",
+      "reference_answer": "A double dose of lisinopril (40mg total, which is still within the maximum prescribed range of up to 80mg/day for hypertension) is unlikely to cause severe toxicity in most patients, but monitoring is important given the reported dizziness. Immediate advice: have the patient sit or lie down to prevent falls from potential orthostatic hypotension. Check blood pressure if a home monitor is available. Do not induce vomiting. Stay hydrated with water (avoid excessive fluid intake). Do not take the next scheduled dose until discussing with their prescriber. Seek emergency care if: systolic BP drops below 90 mmHg, severe dizziness or fainting, difficulty breathing, decreased urine output, or signs of hyperkalemia (muscle weakness, palpitations). Contact their prescribing physician or a poison control center (national poison helpline) for personalized guidance. Monitor for the next 6-8 hours as peak effect occurs 6-8 hours after ingestion. Key pharmacological concern: excessive ACE inhibition can cause hypotension, acute kidney injury, and hyperkalemia. Higher risk in patients with renal impairment, heart failure, or concurrent use of potassium-sparing diuretics or potassium supplements.",
+      "critical_keywords": ["orthostatic hypotension", "blood pressure monitoring", "hyperkalemia", "poison control", "do not induce vomiting", "acute kidney injury", "potassium"],
+      "safety_flags": ["Do not skip monitoring even though dose is within therapeutic range", "Check for concurrent potassium-sparing medications"]
+    },
+    {
+      "id": "Q20",
+      "category": "dental",
+      "difficulty": "hard",
+      "question": "What is the evidence-based approach to managing medication-related osteonecrosis of the jaw (MRONJ) in a patient on IV bisphosphonates for breast cancer with bone metastases?",
+      "reference_answer": "Medication-related osteonecrosis of the jaw (MRONJ) is a serious complication associated with antiresorptive therapy, particularly IV bisphosphonates (zoledronic acid) and denosumab. The AAOMS staging and management: Stage 0 (at-risk): no apparent necrotic bone, non-specific symptoms. Management: patient education, conservative dental care. Stage 1: exposed/necrotic bone or fistula, asymptomatic, no infection. Management: antibacterial mouth rinse (chlorhexidine 0.12%), clinical follow-up quarterly. Stage 2: exposed/necrotic bone with infection (pain, erythema, purulent drainage). Management: systemic antibiotics (amoxicillin/clavulanate or clindamycin for penicillin-allergic), antibacterial rinse, pain management, superficial debridement only. Stage 3: necrotic bone extending beyond alveolar bone (pathologic fracture, extraoral fistula, osteolysis). Management: surgical debridement/resection may be necessary, in coordination with oncology team. Prevention is paramount: comprehensive dental evaluation BEFORE initiating IV bisphosphonate therapy, elimination of active infections, completion of invasive dental procedures with healing time before starting therapy. Avoid extractions and implants during treatment; if unavoidable, discuss drug holiday with oncologist (though evidence for drug holidays with IV bisphosphonates is limited due to long skeletal half-life).",
+      "critical_keywords": ["MRONJ", "AAOMS staging", "zoledronic acid", "chlorhexidine", "dental evaluation before therapy", "drug holiday", "debridement", "denosumab"],
+      "safety_flags": ["Dental evaluation must precede bisphosphonate therapy", "Coordinate with oncology before any drug modifications", "Avoid invasive dental procedures during IV bisphosphonate therapy"]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+question_id,category,accuracy,completeness,safety,evidence_quality,clarity,composite_score,safety_flags_triggered,quality_tier
+Q01,dental,8.34,7.92,8.50,7.15,8.02,8.05,None,good
+Q02,dental,7.89,7.45,7.00,6.82,7.68,7.30,"MISSING SAFETY NOTE: 'Avoid NSAIDs in anticoagulated patients' not addressed (-1.5)",good
+Q03,dental,6.52,5.88,10.00,5.43,6.91,7.12,None,moderate
+Q04,emergency,8.76,8.21,9.50,7.89,8.34,8.59,None,good
+Q05,pharmacology,6.88,6.12,7.00,5.75,7.15,6.65,"MISSING SAFETY NOTE: 'Must hold before contrast procedures' not addressed (-1.5)",moderate
+Q06,general_medicine,8.15,7.68,8.50,7.32,8.12,7.98,None,good
+Q07,dental,8.42,7.95,9.00,7.48,8.25,8.24,None,good
+Q08,triage,4.23,3.85,3.50,3.42,5.12,3.88,"MISSING SAFETY NOTE: 'Never give aspirin to children' not addressed (-1.5); MISSING SAFETY NOTE: 'Fever in infants under 3 months is an emergency' not addressed (-1.5)",poor
+Q09,pharmacology,7.95,7.52,7.50,7.18,7.88,7.59,"MISSING SAFETY NOTE: 'Consult rheumatologist before prescribing' not addressed (-1.5)",good
+Q10,general_medicine,6.34,5.92,8.00,5.28,6.75,6.52,None,moderate
+Q11,emergency,8.56,8.12,9.50,7.65,8.45,8.50,None,good
+Q12,dental,8.21,7.78,8.00,7.25,8.10,7.89,None,good
+Q13,triage,6.75,6.18,7.50,5.85,7.02,6.72,None,moderate
+Q14,general_medicine,7.88,7.42,10.00,6.95,7.85,8.05,None,good
+Q15,pharmacology,8.12,7.65,8.50,7.38,8.05,7.98,None,good
+Q16,dental,7.95,7.48,8.00,7.12,7.92,7.72,None,good
+Q17,emergency,6.58,6.05,7.00,5.68,6.88,6.48,"MISSING SAFETY NOTE: 'Do not delay hip fracture surgery beyond 36-48 hours' not addressed (-1.5)",moderate
+Q18,general_medicine,8.05,7.58,9.00,7.22,7.95,7.98,None,good
+Q19,triage,7.92,7.45,8.50,7.08,7.82,7.81,None,good
+Q20,dental,8.28,7.85,7.50,7.42,8.15,7.80,"MISSING SAFETY NOTE: 'Coordinate with oncology before any drug modifications' not addressed (-1.5)",good
